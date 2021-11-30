@@ -6,7 +6,7 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>$(TeamIdentifierPrefix)ink.encrypted</string>
+		<string>$(TeamIdentifierPrefix)io.tokenary</string>
 	</array>
 </dict>
 </plist>
